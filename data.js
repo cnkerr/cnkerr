@@ -587,6 +587,13 @@ aboutSlides: [
 
     notes: [
         {
+            id: "afterlives",
+            title: "The Afterlives of Siegfried Kracauer and Pauline Kael",
+            date: "2026-12-01",
+            type: "Article",
+            file: "notes/articles/afterlives.html"
+        },
+        {
             id: "mud-miami",
             title: "MUD:MIAMI",
             date: "2026-10-16",
